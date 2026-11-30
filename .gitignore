@@ -207,12 +207,19 @@ cython_debug/
 # .vscode/
 # Temporary file for partial code execution
 tempCodeRunnerFile.py
+!.vscode/c_cpp_properties.json
 
 # Ruff stuff:
 .ruff_cache/
 
 # PyPI configuration file
 .pypirc
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
 
 # Marimo
 marimo/_static/
